@@ -1,0 +1,53 @@
+Centralized (Client-Server) Models
+Bots connect to a central server for instructions.
+The server acts as the “C2” (Command & Control).
+Decentralized (Peer-to-Peer) Models
+No single point of control; bots relay commands among themselves.
+
+P2P structures harden botnets against takedown.
+
+Each infected machine can act as both client and server, sharing updates and commands
+The C2 server is the “puppet master,” sending orders, malware, and data movements to bots.
+
+It enables attackers to execute attacks, harvest data, launch DDoS, and continually control bots
+
+Process Masquerading
+
+Encrypted or Obfuscated Communication
+
+
+Living Off the Land (LOTL)
+Peer-to-Peer C2
+
+Registry Modification
+
+Scheduled Tasks and Services
+
+Web Shells: On compromised web servers, web shells provide remote access and persistence, allowing attackers ongoing control over the host.​
+
+
+BITS Jobs: Leveraging Windows Background Intelligent Transfer Service for hidden downloading and executing of malicious code, avoiding detection due to BITS’ legitimate use.​
+
+Process Injection: Botnet malware injects itself into legitimate Windows processes (such as svchost.exe, explorer.exe), masking its activity as native system operations,
+Fileless Malware Techniques: Attackers use PowerShell, WMI (Windows Management Instrumentation), or other built-in Windows scripting to execute malicious code directly in memory, leaving few or no traces on disk.
+
+DLL Side-Loading: Bots install malicious DLLs into directories where trusted applications load them unknowingly, making their operation appear part of normal software use
+AppInit_DLLs and Startup Folders Abuse: By placing malicious DLLs or executables in AppInit_DLLs registry or Startup folder, bots can ensure their code is loaded early and persistently
+
+Binary Replacement: Malicious binaries can overwrite or replace commonly used system tools (like /usr/bin/ss or /usr/bin/top), ensuring further execution appears routine and evading cursory inspection by system administrators.​
+
+Anti-Analysis and Signal Resistance: Linux bots may ignore common termination signals (e.g., SIGTERM, SIGINT, SIGHUP), or use watchdog threads that restart the process if killed, making removal and analysis harder.​
+
+Obfuscated Scripts: Use of base64-obfuscated Perl or bash scripts, decoded and executed on the fly, to hinder signature-based detection and analysis
+
+Hidden Directories and Files: Creation of hidden directories (e.g., /etc/.etc) or use of immutable file attributes (with chattr) to store malware and configuration away from plain sight and accidental deletion
+
+Immutable Files and Permissions: Changing ownership and setting files/directories as immutable prevents accidental or intentional deletion (via chown and chattr +i).
+
+Cross-Platform Persistence Tools: Using tools like systemd (Linux) and Task Scheduler (Windows) programmatically based on target system.
+
+Hybrid Payload Delivery: Multi-stage loaders delivering OS-specific malware after a common initial stage
+
+
+Domain Generation Algorithms (DGA): Bots generate dynamic domain names to connect with C2 servers, preventing static domain blacklisting and making takedowns difficult.​
+

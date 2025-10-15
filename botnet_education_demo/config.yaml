@@ -1,0 +1,59 @@
+# Educational Botnet Configuration
+# WARNING: FOR EDUCATIONAL USE ONLY IN CONTROLLED ENVIRONMENTS
+# UNAUTHORIZED USE IS ILLEGAL
+
+# Server Configuration
+server:
+  host: "127.0.0.1"  # Localhost only for safety
+  port: 8888
+  max_connections: 100
+  timeout: 30
+
+# Bot Configuration
+bot:
+  heartbeat_interval: 300  # seconds
+  registration_timeout: 10
+  command_timeout: 30
+  max_retries: 3
+
+# Security Configuration
+security:
+  encryption_key: "educational_demo_key_32_chars!!"  # 32 chars for AES-256
+  use_encryption: true
+  certificate_file: null
+
+# Safety Controls
+safety:
+  virtual_environment_required: true
+  network_isolation: true
+  max_runtime_minutes: 30
+  resource_limits:
+    cpu_percent: 10
+    memory_mb: 100
+    network_mbps: 1
+  allowed_targets: ["127.0.0.1", "localhost"]
+  
+# Educational Settings
+education:
+  log_level: "DEBUG"
+  demonstration_mode: true
+  show_warnings: true
+  require_consent: true
+
+# Demo Scenarios
+scenarios:
+  ddos_simulation:
+    enabled: true
+    duration_limit: 30
+    bandwidth_limit: 1048576  # 1 MB/s
+    target_restriction: "localhost_only"
+  
+  data_collection:
+    enabled: true
+    allowed_data: ["system_info", "network_config", "processes"]
+    privacy_protection: true
+    
+  lateral_movement:
+    enabled: true
+    scope: "local_network_only"
+    no_actual_exploitation: true

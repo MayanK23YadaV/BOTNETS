@@ -1,0 +1,312 @@
+2025-10-15 02:37:07,839 - c2_server - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 02:37:07,856 - bot_client - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 02:37:07,859 - lifecycle_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 02:37:07,862 - stealth_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 02:37:07,866 - attack_sim - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 02:37:07,866 - main - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 02:37:43,404 - c2_server - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 02:37:43,410 - bot_client - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 02:37:43,411 - lifecycle_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 02:37:43,411 - stealth_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 02:37:43,412 - attack_sim - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 02:37:43,413 - main - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:14:23,201 - c2_server - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:14:23,209 - bot_client - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:14:23,210 - lifecycle_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:14:23,211 - stealth_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:14:23,212 - attack_sim - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:14:23,212 - main - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:14:58,965 - c2_server - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:14:58,972 - bot_client - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:14:58,973 - lifecycle_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:14:58,974 - stealth_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:14:58,975 - attack_sim - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:14:58,976 - main - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:17:19,649 - c2_server - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:17:19,656 - bot_client - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:17:19,657 - lifecycle_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:17:19,658 - stealth_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:17:19,659 - attack_sim - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:17:19,660 - main - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:17:32,611 - lifecycle_demo - INFO - [EDUCATIONAL] - Botnet lifecycle demonstration initialized in educational mode
+2025-10-15 09:18:18,049 - educational_botnet - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:18:18,049 - c2_server - WARNING - [EDUCATIONAL] - C2 Server started in educational demonstration mode
+2025-10-15 09:18:18,049 - educational_botnet - INFO - [EDUCATIONAL] - Virtual environment check: UNCERTAIN
+2025-10-15 09:18:18,081 - educational_botnet - INFO - [EDUCATIONAL] - Network isolation check: WARNING
+2025-10-15 09:18:18,081 - educational_botnet - INFO - [EDUCATIONAL] - Time limit check: PASSED (remaining: 0:29:59.967164)
+2025-10-15 09:18:18,081 - educational_botnet - INFO - [EDUCATIONAL] - Resource limit check: PASSED (CPU: 0.0%, Memory: 32.3MB)
+2025-10-15 09:18:18,081 - educational_botnet - WARNING - [EDUCATIONAL] - Safety checks failed: ['virtual_environment', 'network_isolation']
+2025-10-15 09:18:18,081 - c2_server - ERROR - [EDUCATIONAL] - Safety checks failed. Server will not start.
+2025-10-15 09:18:18,082 - lifecycle_demo - ERROR - [EDUCATIONAL] - Step 2 failed: C2 Server Deployment
+2025-10-15 09:20:50,893 - educational_botnet - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:20:50,893 - c2_server - WARNING - [EDUCATIONAL] - C2 Server started in educational demonstration mode
+2025-10-15 09:20:50,894 - educational_botnet - INFO - [EDUCATIONAL] - Virtual environment check: UNCERTAIN
+2025-10-15 09:20:50,919 - educational_botnet - INFO - [EDUCATIONAL] - Network isolation check: WARNING
+2025-10-15 09:20:50,919 - educational_botnet - INFO - [EDUCATIONAL] - Time limit check: PASSED (remaining: 0:29:59.973337)
+2025-10-15 09:20:50,919 - educational_botnet - INFO - [EDUCATIONAL] - Resource limit check: PASSED (CPU: 0.0%, Memory: 32.3MB)
+2025-10-15 09:20:50,920 - educational_botnet - WARNING - [EDUCATIONAL] - Safety checks failed: ['virtual_environment', 'network_isolation']
+2025-10-15 09:20:50,920 - c2_server - ERROR - [EDUCATIONAL] - Safety checks failed. Server will not start.
+2025-10-15 09:22:19,660 - c2_server - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:22:19,668 - bot_client - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:22:19,669 - lifecycle_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:22:19,669 - stealth_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:22:19,670 - attack_sim - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:22:19,670 - main - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:22:24,164 - educational_botnet - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:22:24,164 - c2_server - WARNING - [EDUCATIONAL] - C2 Server started in educational demonstration mode
+2025-10-15 09:22:24,165 - educational_botnet - INFO - [EDUCATIONAL] - Virtual environment check: UNCERTAIN
+2025-10-15 09:22:24,190 - educational_botnet - INFO - [EDUCATIONAL] - Network isolation check: WARNING
+2025-10-15 09:22:24,190 - educational_botnet - INFO - [EDUCATIONAL] - Time limit check: PASSED (remaining: 0:29:59.973421)
+2025-10-15 09:22:24,190 - educational_botnet - INFO - [EDUCATIONAL] - Resource limit check: PASSED (CPU: 0.0%, Memory: 32.3MB)
+2025-10-15 09:22:24,190 - educational_botnet - WARNING - [EDUCATIONAL] - Safety checks failed: ['virtual_environment', 'network_isolation']
+2025-10-15 09:22:24,190 - c2_server - ERROR - [EDUCATIONAL] - Safety checks failed. Server will not start.
+2025-10-15 09:23:38,321 - c2_server - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:23:38,328 - bot_client - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:23:38,329 - lifecycle_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:23:38,330 - stealth_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:23:38,330 - attack_sim - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 09:23:38,331 - main - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:09:32,103 - c2_server - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:09:32,117 - bot_client - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:09:32,118 - lifecycle_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:09:32,119 - stealth_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:09:32,119 - attack_sim - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:09:32,120 - main - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:09:36,643 - c2_server - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:09:36,650 - bot_client - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:09:36,651 - lifecycle_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:09:36,652 - stealth_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:09:36,652 - attack_sim - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:09:36,652 - main - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:10:08,411 - c2_server - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:10:08,427 - bot_client - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:10:08,428 - lifecycle_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:10:08,429 - stealth_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:10:08,430 - attack_sim - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:10:08,430 - main - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:11:20,944 - educational_botnet - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:11:20,944 - educational_botnet - INFO - [EDUCATIONAL] - Virtual environment check: PASSED - Test forced to pass on base machine
+2025-10-15 10:11:20,945 - educational_botnet - INFO - [EDUCATIONAL] - Virtual environment check: PASSED - Test forced to pass on base machine
+2025-10-15 10:11:20,981 - educational_botnet - INFO - [EDUCATIONAL] - Network isolation check: WARNING
+2025-10-15 10:11:20,981 - educational_botnet - INFO - [EDUCATIONAL] - Time limit check: PASSED (remaining: 0:29:59.962720)
+2025-10-15 10:11:20,981 - educational_botnet - INFO - [EDUCATIONAL] - Resource limit check: PASSED (CPU: 0.0%, Memory: 28.7MB)
+2025-10-15 10:11:20,981 - educational_botnet - WARNING - [EDUCATIONAL] - Safety checks failed: ['network_isolation']
+2025-10-15 10:11:26,186 - c2_server - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:11:26,192 - bot_client - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:11:26,193 - lifecycle_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:11:26,193 - stealth_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:11:26,194 - attack_sim - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 10:11:26,194 - main - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:01:48,462 - c2_server - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:01:48,470 - bot_client - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:01:48,471 - lifecycle_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:01:48,472 - stealth_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:01:48,472 - attack_sim - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:01:48,472 - main - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:01:58,873 - c2_server - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:01:58,883 - bot_client - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:01:58,884 - lifecycle_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:01:58,885 - stealth_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:01:58,886 - attack_sim - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:01:58,886 - main - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:02:07,907 - lifecycle_demo - INFO - [EDUCATIONAL] - Botnet lifecycle demonstration initialized in educational mode
+2025-10-15 11:02:12,104 - educational_botnet - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:02:12,104 - c2_server - WARNING - [EDUCATIONAL] - C2 Server started in educational demonstration mode
+2025-10-15 11:02:12,104 - educational_botnet - INFO - [EDUCATIONAL] - Virtual environment check: PASSED - Test forced to pass on base machine
+2025-10-15 11:02:12,137 - educational_botnet - INFO - [EDUCATIONAL] - Network isolation check: WARNING
+2025-10-15 11:02:12,137 - educational_botnet - INFO - [EDUCATIONAL] - Time limit check: PASSED (remaining: 0:29:59.966035)
+2025-10-15 11:02:12,137 - educational_botnet - INFO - [EDUCATIONAL] - Resource limit check: PASSED (CPU: 0.0%, Memory: 32.1MB)
+2025-10-15 11:02:12,137 - educational_botnet - WARNING - [EDUCATIONAL] - Safety checks failed: ['network_isolation']
+2025-10-15 11:02:12,137 - c2_server - ERROR - [EDUCATIONAL] - Safety checks failed. Server will not start.
+2025-10-15 11:02:12,138 - lifecycle_demo - ERROR - [EDUCATIONAL] - Step 2 failed: C2 Server Deployment
+2025-10-15 11:04:19,796 - educational_botnet - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:04:19,822 - educational_botnet - INFO - [EDUCATIONAL] - Network isolation check: PASSED - Test forced to pass on has external connections environment
+2025-10-15 11:04:19,823 - educational_botnet - INFO - [EDUCATIONAL] - Virtual environment check: PASSED - Test forced to pass on base machine
+2025-10-15 11:04:19,848 - educational_botnet - INFO - [EDUCATIONAL] - Network isolation check: PASSED - Test forced to pass on has external connections environment
+2025-10-15 11:04:19,848 - educational_botnet - INFO - [EDUCATIONAL] - Time limit check: PASSED (remaining: 0:29:59.947680)
+2025-10-15 11:04:19,848 - educational_botnet - INFO - [EDUCATIONAL] - Resource limit check: PASSED (CPU: 0.0%, Memory: 28.8MB)
+2025-10-15 11:04:23,827 - c2_server - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:04:23,833 - bot_client - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:04:23,834 - lifecycle_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:04:23,835 - stealth_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:04:23,836 - attack_sim - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:04:23,836 - main - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:04:41,035 - lifecycle_demo - INFO - [EDUCATIONAL] - Botnet lifecycle demonstration initialized in educational mode
+2025-10-15 11:04:46,070 - educational_botnet - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:04:46,071 - c2_server - WARNING - [EDUCATIONAL] - C2 Server started in educational demonstration mode
+2025-10-15 11:04:46,071 - educational_botnet - INFO - [EDUCATIONAL] - Virtual environment check: PASSED - Test forced to pass on base machine
+2025-10-15 11:04:46,103 - educational_botnet - INFO - [EDUCATIONAL] - Network isolation check: WARNING
+2025-10-15 11:04:46,103 - educational_botnet - INFO - [EDUCATIONAL] - Time limit check: PASSED (remaining: 0:29:59.967037)
+2025-10-15 11:04:46,103 - educational_botnet - INFO - [EDUCATIONAL] - Resource limit check: PASSED (CPU: 0.0%, Memory: 32.1MB)
+2025-10-15 11:04:46,103 - educational_botnet - WARNING - [EDUCATIONAL] - Safety checks failed: ['network_isolation']
+2025-10-15 11:04:46,103 - c2_server - ERROR - [EDUCATIONAL] - Safety checks failed. Server will not start.
+2025-10-15 11:04:46,104 - lifecycle_demo - ERROR - [EDUCATIONAL] - Step 2 failed: C2 Server Deployment
+2025-10-15 11:05:01,917 - c2_server - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:05:01,926 - bot_client - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:05:01,927 - lifecycle_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:05:01,927 - stealth_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:05:01,928 - attack_sim - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:05:01,929 - main - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:05:04,121 - lifecycle_demo - INFO - [EDUCATIONAL] - Botnet lifecycle demonstration initialized in educational mode
+2025-10-15 11:05:07,658 - educational_botnet - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:05:07,658 - c2_server - WARNING - [EDUCATIONAL] - C2 Server started in educational demonstration mode
+2025-10-15 11:05:07,658 - educational_botnet - INFO - [EDUCATIONAL] - Virtual environment check: PASSED - Test forced to pass on base machine
+2025-10-15 11:05:07,689 - educational_botnet - INFO - [EDUCATIONAL] - Network isolation check: PASSED - Test forced to pass on has external connections environment
+2025-10-15 11:05:07,689 - educational_botnet - INFO - [EDUCATIONAL] - Time limit check: PASSED (remaining: 0:29:59.968399)
+2025-10-15 11:05:07,689 - educational_botnet - INFO - [EDUCATIONAL] - Resource limit check: PASSED (CPU: 0.0%, Memory: 31.9MB)
+2025-10-15 11:05:07,690 - c2_server - INFO - [EDUCATIONAL] - Educational C2 Server started on 127.0.0.1:8888
+2025-10-15 11:05:07,691 - educational_botnet - INFO - [EDUCATIONAL] - Virtual environment check: PASSED - Test forced to pass on base machine
+2025-10-15 11:05:07,723 - educational_botnet - INFO - [EDUCATIONAL] - Network isolation check: PASSED - Test forced to pass on has external connections environment
+2025-10-15 11:05:07,723 - educational_botnet - INFO - [EDUCATIONAL] - Time limit check: PASSED (remaining: 0:29:59.933788)
+2025-10-15 11:05:07,724 - educational_botnet - INFO - [EDUCATIONAL] - Resource limit check: EXCEEDED (CPU: 116.2%, Memory: 31.9MB)
+2025-10-15 11:05:07,724 - educational_botnet - WARNING - [EDUCATIONAL] - Safety checks failed: ['resource_limits']
+2025-10-15 11:05:07,724 - c2_server - WARNING - [EDUCATIONAL] - Safety checks failed during operation
+2025-10-15 11:05:11,707 - educational_botnet - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:05:11,722 - bot_client - WARNING - [EDUCATIONAL] - Bot client edu_bot_19fa7510 started in educational mode
+2025-10-15 11:05:12,239 - educational_botnet - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:05:12,253 - bot_client - WARNING - [EDUCATIONAL] - Bot client edu_bot_7f5bb1bd started in educational mode
+2025-10-15 11:05:12,769 - educational_botnet - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:05:12,784 - bot_client - WARNING - [EDUCATIONAL] - Bot client edu_bot_11caba8a started in educational mode
+2025-10-15 11:05:15,285 - educational_botnet - INFO - [EDUCATIONAL] - Virtual environment check: PASSED - Test forced to pass on base machine
+2025-10-15 11:05:15,313 - educational_botnet - INFO - [EDUCATIONAL] - Network isolation check: PASSED - Test forced to pass on has external connections environment
+2025-10-15 11:05:15,314 - educational_botnet - INFO - [EDUCATIONAL] - Time limit check: PASSED (remaining: 0:29:56.392884)
+2025-10-15 11:05:15,314 - educational_botnet - INFO - [EDUCATIONAL] - Resource limit check: PASSED (CPU: 0.0%, Memory: 32.1MB)
+2025-10-15 11:05:15,314 - bot_client - INFO - [EDUCATIONAL] - Connected to C2 server at 127.0.0.1:8888
+2025-10-15 11:05:15,314 - c2_server - INFO - [EDUCATIONAL] - New bot connection from ('127.0.0.1', 37592)
+2025-10-15 11:05:15,322 - c2_server - INFO - [EDUCATIONAL] - Bot registered: edu_bot_19fa7510 from ('127.0.0.1', 37592)
+2025-10-15 11:05:15,323 - bot_client - INFO - [EDUCATIONAL] - Bot edu_bot_19fa7510 registered successfully
+2025-10-15 11:05:15,323 - bot_client - INFO - [EDUCATIONAL] - Educational bot edu_bot_19fa7510 started successfully
+2025-10-15 11:05:15,324 - educational_botnet - INFO - [EDUCATIONAL] - Virtual environment check: PASSED - Test forced to pass on base machine
+2025-10-15 11:05:15,352 - educational_botnet - INFO - [EDUCATIONAL] - Network isolation check: PASSED - Test forced to pass on has external connections environment
+2025-10-15 11:05:15,352 - educational_botnet - INFO - [EDUCATIONAL] - Time limit check: PASSED (remaining: 0:29:56.354282)
+2025-10-15 11:05:15,352 - educational_botnet - INFO - [EDUCATIONAL] - Resource limit check: EXCEEDED (CPU: 103.7%, Memory: 32.5MB)
+2025-10-15 11:05:15,353 - educational_botnet - WARNING - [EDUCATIONAL] - Safety checks failed: ['resource_limits']
+2025-10-15 11:05:15,353 - bot_client - WARNING - [EDUCATIONAL] - Safety checks failed during operation
+2025-10-15 11:05:16,325 - educational_botnet - INFO - [EDUCATIONAL] - Virtual environment check: PASSED - Test forced to pass on base machine
+2025-10-15 11:05:16,353 - educational_botnet - INFO - [EDUCATIONAL] - Network isolation check: PASSED - Test forced to pass on has external connections environment
+2025-10-15 11:05:16,353 - educational_botnet - INFO - [EDUCATIONAL] - Time limit check: PASSED (remaining: 0:29:55.885012)
+2025-10-15 11:05:16,353 - educational_botnet - INFO - [EDUCATIONAL] - Resource limit check: PASSED (CPU: 0.0%, Memory: 32.5MB)
+2025-10-15 11:05:16,354 - bot_client - INFO - [EDUCATIONAL] - Connected to C2 server at 127.0.0.1:8888
+2025-10-15 11:05:16,354 - c2_server - INFO - [EDUCATIONAL] - New bot connection from ('127.0.0.1', 37604)
+2025-10-15 11:05:16,356 - c2_server - INFO - [EDUCATIONAL] - Bot registered: edu_bot_7f5bb1bd from ('127.0.0.1', 37604)
+2025-10-15 11:05:16,356 - bot_client - INFO - [EDUCATIONAL] - Bot edu_bot_7f5bb1bd registered successfully
+2025-10-15 11:05:16,356 - bot_client - INFO - [EDUCATIONAL] - Educational bot edu_bot_7f5bb1bd started successfully
+2025-10-15 11:05:16,358 - educational_botnet - INFO - [EDUCATIONAL] - Virtual environment check: PASSED - Test forced to pass on base machine
+2025-10-15 11:05:16,384 - educational_botnet - INFO - [EDUCATIONAL] - Network isolation check: PASSED - Test forced to pass on has external connections environment
+2025-10-15 11:05:16,385 - educational_botnet - INFO - [EDUCATIONAL] - Time limit check: PASSED (remaining: 0:29:55.853498)
+2025-10-15 11:05:16,385 - educational_botnet - INFO - [EDUCATIONAL] - Resource limit check: EXCEEDED (CPU: 63.5%, Memory: 32.6MB)
+2025-10-15 11:05:16,385 - educational_botnet - WARNING - [EDUCATIONAL] - Safety checks failed: ['resource_limits']
+2025-10-15 11:05:16,385 - bot_client - WARNING - [EDUCATIONAL] - Safety checks failed during operation
+2025-10-15 11:05:17,359 - educational_botnet - INFO - [EDUCATIONAL] - Virtual environment check: PASSED - Test forced to pass on base machine
+2025-10-15 11:05:17,390 - educational_botnet - INFO - [EDUCATIONAL] - Network isolation check: PASSED - Test forced to pass on has external connections environment
+2025-10-15 11:05:17,390 - educational_botnet - INFO - [EDUCATIONAL] - Time limit check: PASSED (remaining: 0:29:55.378518)
+2025-10-15 11:05:17,390 - educational_botnet - INFO - [EDUCATIONAL] - Resource limit check: PASSED (CPU: 0.0%, Memory: 32.6MB)
+2025-10-15 11:05:17,390 - bot_client - INFO - [EDUCATIONAL] - Connected to C2 server at 127.0.0.1:8888
+2025-10-15 11:05:17,391 - c2_server - INFO - [EDUCATIONAL] - New bot connection from ('127.0.0.1', 37614)
+2025-10-15 11:05:17,392 - c2_server - INFO - [EDUCATIONAL] - Bot registered: edu_bot_11caba8a from ('127.0.0.1', 37614)
+2025-10-15 11:05:17,392 - bot_client - INFO - [EDUCATIONAL] - Bot edu_bot_11caba8a registered successfully
+2025-10-15 11:05:17,393 - bot_client - INFO - [EDUCATIONAL] - Educational bot edu_bot_11caba8a started successfully
+2025-10-15 11:05:17,394 - educational_botnet - INFO - [EDUCATIONAL] - Virtual environment check: PASSED - Test forced to pass on base machine
+2025-10-15 11:05:17,426 - educational_botnet - INFO - [EDUCATIONAL] - Network isolation check: PASSED - Test forced to pass on has external connections environment
+2025-10-15 11:05:17,426 - educational_botnet - INFO - [EDUCATIONAL] - Time limit check: PASSED (remaining: 0:29:55.342606)
+2025-10-15 11:05:17,426 - educational_botnet - INFO - [EDUCATIONAL] - Resource limit check: EXCEEDED (CPU: 83.7%, Memory: 32.8MB)
+2025-10-15 11:05:17,426 - educational_botnet - WARNING - [EDUCATIONAL] - Safety checks failed: ['resource_limits']
+2025-10-15 11:05:17,426 - bot_client - WARNING - [EDUCATIONAL] - Safety checks failed during operation
+2025-10-15 11:05:20,395 - c2_server - INFO - [EDUCATIONAL] - Command sent to edu_bot_19fa7510: system_info
+2025-10-15 11:05:20,395 - bot_client - INFO - [EDUCATIONAL] - Received command: system_info
+2025-10-15 11:05:20,397 - bot_client - INFO - [EDUCATIONAL] - Received command: system_info
+2025-10-15 11:05:20,397 - c2_server - INFO - [EDUCATIONAL] - Command sent to edu_bot_7f5bb1bd: system_info
+2025-10-15 11:05:20,398 - c2_server - INFO - [EDUCATIONAL] - Command sent to edu_bot_11caba8a: system_info
+2025-10-15 11:05:20,398 - bot_client - INFO - [EDUCATIONAL] - Received command: system_info
+2025-10-15 11:05:20,398 - c2_server - INFO - [EDUCATIONAL] - Broadcast command 'system_info' sent to 3 bots
+2025-10-15 11:05:20,446 - bot_client - INFO - [EDUCATIONAL] - Command response sent: system_info - Success: True
+2025-10-15 11:05:20,447 - c2_server - INFO - [EDUCATIONAL] - Command response from edu_bot_19fa7510: system_info - Success: True
+2025-10-15 11:05:20,447 - bot_client - INFO - [EDUCATIONAL] - Command response sent: system_info - Success: True
+2025-10-15 11:05:20,448 - c2_server - INFO - [EDUCATIONAL] - Command response from edu_bot_11caba8a: system_info - Success: True
+2025-10-15 11:05:20,448 - bot_client - INFO - [EDUCATIONAL] - Command response sent: system_info - Success: True
+2025-10-15 11:05:20,449 - c2_server - INFO - [EDUCATIONAL] - Command response from edu_bot_7f5bb1bd: system_info - Success: True
+2025-10-15 11:05:23,400 - c2_server - INFO - [EDUCATIONAL] - Command sent to edu_bot_19fa7510: network_info
+2025-10-15 11:05:23,400 - bot_client - INFO - [EDUCATIONAL] - Received command: network_info
+2025-10-15 11:05:23,401 - c2_server - INFO - [EDUCATIONAL] - Command sent to edu_bot_7f5bb1bd: network_info
+2025-10-15 11:05:23,401 - bot_client - INFO - [EDUCATIONAL] - Received command: network_info
+2025-10-15 11:05:23,401 - c2_server - INFO - [EDUCATIONAL] - Command sent to edu_bot_11caba8a: network_info
+2025-10-15 11:05:23,401 - bot_client - INFO - [EDUCATIONAL] - Received command: network_info
+2025-10-15 11:05:23,401 - c2_server - INFO - [EDUCATIONAL] - Broadcast command 'network_info' sent to 3 bots
+2025-10-15 11:05:23,520 - c2_server - INFO - [EDUCATIONAL] - Command response from edu_bot_11caba8a: network_info - Success: True
+2025-10-15 11:05:23,520 - bot_client - INFO - [EDUCATIONAL] - Command response sent: network_info - Success: True
+2025-10-15 11:05:23,525 - bot_client - INFO - [EDUCATIONAL] - Command response sent: network_info - Success: True
+2025-10-15 11:05:23,525 - c2_server - INFO - [EDUCATIONAL] - Command response from edu_bot_7f5bb1bd: network_info - Success: True
+2025-10-15 11:05:23,536 - bot_client - INFO - [EDUCATIONAL] - Command response sent: network_info - Success: True
+2025-10-15 11:05:23,536 - c2_server - INFO - [EDUCATIONAL] - Command response from edu_bot_19fa7510: network_info - Success: True
+2025-10-15 11:05:26,402 - c2_server - INFO - [EDUCATIONAL] - Command sent to edu_bot_19fa7510: process_list
+2025-10-15 11:05:26,403 - bot_client - INFO - [EDUCATIONAL] - Received command: process_list
+2025-10-15 11:05:26,403 - c2_server - INFO - [EDUCATIONAL] - Command sent to edu_bot_7f5bb1bd: process_list
+2025-10-15 11:05:26,403 - bot_client - INFO - [EDUCATIONAL] - Received command: process_list
+2025-10-15 11:05:26,404 - c2_server - INFO - [EDUCATIONAL] - Command sent to edu_bot_11caba8a: process_list
+2025-10-15 11:05:26,404 - bot_client - INFO - [EDUCATIONAL] - Received command: process_list
+2025-10-15 11:05:26,404 - c2_server - INFO - [EDUCATIONAL] - Broadcast command 'process_list' sent to 3 bots
+2025-10-15 11:05:26,732 - bot_client - INFO - [EDUCATIONAL] - Command response sent: process_list - Success: True
+2025-10-15 11:05:26,732 - c2_server - ERROR - [EDUCATIONAL] - Error in communication with edu_bot_11caba8a: Unterminated string starting at: line 1 column 4096 (char 4095)
+2025-10-15 11:05:26,733 - c2_server - INFO - [EDUCATIONAL] - Bot disconnected: edu_bot_11caba8a
+2025-10-15 11:05:26,734 - bot_client - ERROR - [EDUCATIONAL] - Error in command listener: [Errno 104] Connection reset by peer
+2025-10-15 11:05:26,738 - bot_client - INFO - [EDUCATIONAL] - Command response sent: process_list - Success: True
+2025-10-15 11:05:26,739 - c2_server - ERROR - [EDUCATIONAL] - Error in communication with edu_bot_7f5bb1bd: Unterminated string starting at: line 1 column 4096 (char 4095)
+2025-10-15 11:05:26,739 - c2_server - INFO - [EDUCATIONAL] - Bot disconnected: edu_bot_7f5bb1bd
+2025-10-15 11:05:26,740 - bot_client - ERROR - [EDUCATIONAL] - Error in command listener: [Errno 104] Connection reset by peer
+2025-10-15 11:05:26,745 - bot_client - INFO - [EDUCATIONAL] - Command response sent: process_list - Success: True
+2025-10-15 11:05:26,746 - c2_server - ERROR - [EDUCATIONAL] - Error in communication with edu_bot_19fa7510: Unterminated string starting at: line 1 column 4096 (char 4095)
+2025-10-15 11:05:26,746 - c2_server - INFO - [EDUCATIONAL] - Bot disconnected: edu_bot_19fa7510
+2025-10-15 11:05:26,746 - bot_client - ERROR - [EDUCATIONAL] - Error in command listener: [Errno 104] Connection reset by peer
+2025-10-15 11:05:29,405 - c2_server - INFO - [EDUCATIONAL] - Broadcast command 'ping_test' sent to 0 bots
+2025-10-15 11:05:32,406 - c2_server - INFO - [EDUCATIONAL] - Broadcast command 'educational_message' sent to 0 bots
+2025-10-15 11:05:37,725 - educational_botnet - INFO - [EDUCATIONAL] - Virtual environment check: PASSED - Test forced to pass on base machine
+2025-10-15 11:05:37,753 - educational_botnet - INFO - [EDUCATIONAL] - Network isolation check: PASSED - Test forced to pass on has external connections environment
+2025-10-15 11:05:37,753 - educational_botnet - INFO - [EDUCATIONAL] - Time limit check: PASSED (remaining: 0:29:29.903955)
+2025-10-15 11:05:37,754 - educational_botnet - INFO - [EDUCATIONAL] - Resource limit check: PASSED (CPU: 3.5%, Memory: 34.3MB)
+2025-10-15 11:05:41,433 - bot_client - INFO - [EDUCATIONAL] - Shutting down educational bot edu_bot_19fa7510
+2025-10-15 11:05:41,434 - bot_client - INFO - [EDUCATIONAL] - Educational bot edu_bot_19fa7510 shutdown complete
+2025-10-15 11:05:41,434 - bot_client - INFO - [EDUCATIONAL] - Shutting down educational bot edu_bot_7f5bb1bd
+2025-10-15 11:05:41,434 - bot_client - INFO - [EDUCATIONAL] - Educational bot edu_bot_7f5bb1bd shutdown complete
+2025-10-15 11:05:41,434 - bot_client - INFO - [EDUCATIONAL] - Shutting down educational bot edu_bot_11caba8a
+2025-10-15 11:05:41,435 - bot_client - INFO - [EDUCATIONAL] - Educational bot edu_bot_11caba8a shutdown complete
+2025-10-15 11:05:41,435 - c2_server - INFO - [EDUCATIONAL] - Stopping Educational C2 Server...
+2025-10-15 11:05:41,435 - c2_server - INFO - [EDUCATIONAL] - Educational C2 Server stopped
+2025-10-15 11:50:22,038 - c2_server - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:50:22,051 - bot_client - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:50:22,052 - lifecycle_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:50:22,054 - stealth_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:50:22,056 - attack_sim - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:50:22,056 - main - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:50:39,701 - c2_server - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:50:39,717 - bot_client - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:50:39,718 - lifecycle_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:50:39,720 - stealth_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:50:39,722 - attack_sim - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:50:39,723 - main - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:51:14,699 - c2_server - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:51:14,711 - bot_client - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:51:14,713 - lifecycle_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:51:14,715 - stealth_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:51:14,716 - attack_sim - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:51:14,717 - main - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:51:14,768 - educational_botnet - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:51:14,769 - c2_server - WARNING - [EDUCATIONAL] - C2 Server started in educational demonstration mode
+2025-10-15 11:51:14,769 - educational_botnet - INFO - [EDUCATIONAL] - Virtual environment check: PASSED - Test forced to pass on base machine
+2025-10-15 11:51:14,825 - educational_botnet - INFO - [EDUCATIONAL] - Network isolation check: PASSED - Test forced to pass on has external connections environment
+2025-10-15 11:51:14,825 - educational_botnet - INFO - [EDUCATIONAL] - Time limit check: PASSED (remaining: 0:29:59.942175)
+2025-10-15 11:51:14,826 - educational_botnet - INFO - [EDUCATIONAL] - Resource limit check: PASSED (CPU: 0.0%, Memory: 31.7MB)
+2025-10-15 11:51:14,826 - c2_server - INFO - [EDUCATIONAL] - Educational C2 Server started on 127.0.0.1:8888
+2025-10-15 11:51:44,680 - c2_server - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:51:44,695 - bot_client - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:51:44,697 - lifecycle_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:51:44,699 - stealth_demo - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:51:44,701 - attack_sim - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:51:44,702 - main - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:51:44,741 - educational_botnet - INFO - [EDUCATIONAL] - Educational botnet logging initialized - FOR EDUCATIONAL USE ONLY
+2025-10-15 11:51:44,772 - bot_client - WARNING - [EDUCATIONAL] - Bot client edu_bot_ddcb4134 started in educational mode
+2025-10-15 11:51:44,773 - educational_botnet - INFO - [EDUCATIONAL] - Virtual environment check: PASSED - Test forced to pass on base machine
+2025-10-15 11:51:44,814 - educational_botnet - INFO - [EDUCATIONAL] - Network isolation check: PASSED - Test forced to pass on has external connections environment
+2025-10-15 11:51:44,814 - educational_botnet - INFO - [EDUCATIONAL] - Time limit check: PASSED (remaining: 0:29:59.925580)
+2025-10-15 11:51:44,815 - educational_botnet - INFO - [EDUCATIONAL] - Resource limit check: PASSED (CPU: 0.0%, Memory: 32.0MB)
+2025-10-15 11:51:44,815 - bot_client - ERROR - [EDUCATIONAL] - Failed to connect to C2 server: [Errno 111] Connection refused
+2025-10-15 11:51:44,815 - bot_client - ERROR - [EDUCATIONAL] - Failed to connect to C2 server
